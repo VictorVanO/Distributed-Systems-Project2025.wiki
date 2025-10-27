@@ -1,6 +1,6 @@
 What is Flux used for, and how to configure it.
 
-Steps:
+## Steps
 - Install Flux (using chocolatey)
 ```
 choco install flux
@@ -59,4 +59,46 @@ kubectl get secret flux-system -n flux-system -o jsonpath="{.data.identity\.pub}
 ```
 flux reconcile source git flux-system --namespace flux-system
 flux reconcile image update scalable-project-app --namespace flux-system
+```
+
+## Debug commands
+- Check for every missing/failing pods in flux-system
+```
+kubectl get pods -n flux-system
+```
+You are looking for **helm-controller, image-automation-controller, image-reflector-controller, kustomize-controller, notification-controller and source-controller** to be in a **"Running"** state.
+
+- If you see **"CrashLoopBackOff"** status on some components, they could be failing because their CRDs are missing. You need to reinstall the missing CRDs:
+```
+flux install --components-extra=image-reflector-controller,image-automation-controller, ...[other missing CRDs]
+
+# Restart the controllers
+kubectl rollout restart deploy/[controller-name] -n flux-system
+
+# Verify pods are Running
+kubectl get pods -n flux-system
+```
+- Then confirm the CRDs have been installed:
+```
+kubectl get crds | Select-String "image.toolkit.fluxcd.io"
+
+# Expected output:
+imagerepositories.image.toolkit.fluxcd.io
+imagepolicies.image.toolkit.fluxcd.io
+imageupdateautomations.image.toolkit.fluxcd.io
+```
+
+- Others:
+```
+# Check if image was scanned
+flux get image repository scalable-project-app
+
+# Get all images
+flux get image policy scalable-project-app                        
+
+# Check image in use
+kubectl get deployment scalable-project-deployment -o jsonpath='{.spec.template.spec.containers[0].image}'
+
+# Get CRDs versions
+kubectl get deployments -n flux-system -o jsonpath="{range .items[*]}{.metadata.name}: {.spec.template.spec.containers[0].image}{'\n'}{end}"
 ```
