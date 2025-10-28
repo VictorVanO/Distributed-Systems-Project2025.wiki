@@ -1,0 +1,1 @@
+(replication, sharding, migration strategy)
