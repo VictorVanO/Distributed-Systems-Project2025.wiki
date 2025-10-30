@@ -144,7 +144,7 @@ The GitHub Actions workflow automatically:
 4. **Pushes to Docker Hub** (on main branch only)
 5. **Tests Docker images** (on pull requests)
 
-See the [[CI/CD Pipeline Details](https://claude.ai/chat/CI-CD-Pipeline-Details)](./CI-CD-Pipeline-Details) wiki page for comprehensive information.
+See the [CI/CD Pipeline Details](https://github.com/VictorVanO/Distributed-Systems-Project2025/wiki/CI-CD-Pipeline-Details) wiki page for comprehensive information.
 
 ## Common Tasks
 
@@ -198,10 +198,10 @@ import pdb; pdb.set_trace()
 
 After completing setup:
 
-1. Read the [[Cluster Setup Instructions](https://claude.ai/chat/Cluster-Setup-Instructions)](./Cluster-Setup-Instructions) for deployment information
-2. Familiarize yourself with the [[CI/CD Pipeline Details](https://claude.ai/chat/CI-CD-Pipeline-Details)](./CI-CD-Pipeline-Details)
-3. Understand the [[Monitoring & Scaling Setup](https://claude.ai/chat/Monitoring-and-Scaling-Setup)](./Monitoring-and-Scaling-Setup)
-4. Review the [[Database Setup Guide](https://claude.ai/chat/Database-Setup-Guide)](./Database-Setup-Guide) if working with data persistence
+1. Read the [Cluster Setup Instructions](https://github.com/VictorVanO/Distributed-Systems-Project2025/wiki/CI-CD-Pipeline-Details) for deployment information
+2. Familiarize yourself with the [CI/CD Pipeline Details](https://github.com/VictorVanO/Distributed-Systems-Project2025/wiki/CI-CD-Pipeline-Details)
+3. Understand the [Monitoring & Scaling Setup](https://github.com/VictorVanO/Distributed-Systems-Project2025/wiki/CI-CD-Pipeline-Details)
+4. Review the [Database Setup Guide](https://github.com/VictorVanO/Distributed-Systems-Project2025/wiki/CI-CD-Pipeline-Details) if working with data persistence
 
 ## Troubleshooting
 
