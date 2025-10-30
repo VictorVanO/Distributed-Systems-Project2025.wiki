@@ -1,8 +1,3 @@
 Welcome to the Distributed-Systems-Project2025 wiki!
 
-- [Flux Configuration][flux]
-- [Manage Kubernetes Dashboard][kubernetes]
-
-<!-- Links -->
-[flux]: https://github.com/VictorVanO/Distributed-Systems-Project2025/wiki/Flux-Configuration
-[kubernetes]: https://github.com/VictorVanO/Distributed-Systems-Project2025/wiki/Manage-Kubernetes-Dashboard
+If you want to contribuate to this project, see our [onboarding guide for new developers](https://github.com/VictorVanO/Distributed-Systems-Project2025/wiki/Onboarding-guide-for-new-developers) !
