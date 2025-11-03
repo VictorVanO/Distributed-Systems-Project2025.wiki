@@ -24,7 +24,7 @@ kubectl get sa -n kubernetes-dashboard
 ```
 If there is NOT a "admin-user" service account, create a **"dashboard-admin.yaml"** file then apply it:
 ```
-kubectl apply -f dashboard-admin.yaml
+kubectl apply -f k8s/dashboard-admin.yaml
 ```
 - Then generate the admin-user token to login into the dashboard:
 ```
