@@ -7,4 +7,4 @@ If you want to contribute to this project, see our [onboarding guide for new dev
 - [CI/CD Pipeline Details](https://github.com/VictorVanO/Distributed-Systems-Project2025/wiki/CI-CD-Pipeline-Details)
 - [Flux Configuration](https://github.com/VictorVanO/Distributed-Systems-Project2025/wiki/Flux-Configuration)
 - [Database Setup Guide](https://github.com/VictorVanO/Distributed-Systems-Project2025/wiki/Database-Setup)
-- [Monitoring & Scaling Setup]
+- [Kubernetes Dashboard](https://github.com/VictorVanO/Distributed-Systems-Project2025/wiki/Manage-Kubernetes-Dashboard)
