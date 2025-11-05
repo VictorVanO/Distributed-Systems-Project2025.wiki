@@ -3,6 +3,14 @@ The goal of this part is to make our application scalable (it can handle more us
 1. Sharding → split the data into several databases so each one handles less load.
 2. Replication → keep a real-time copy of each database, so if one fails, another one takes over.
 
+# MySQL
+We chose MySQL as our database system because it is:
+* Easy to use and integrate with Flask
+* Supports replication and sharding
+* Well suited for scalable distributed systems
+
+Each MySQL server runs inside a Docker container.All containers are connected inside the same Docker network, so they can communicate by name (e.g. mysql_s0_primary).
+
 # Architecture Overview
 Each shard has the same table (contacts), but stores different data. The Flask app decides which shard to use depending on the user’s email address. Every shard has 2 servers:
 * Primary → receives new insertions (writes)
@@ -46,9 +54,6 @@ The Primary server is used for insertions and updates and the Replica automatica
 
 
 # Setup Steps
-Each MySQL server runs in its own Docker container. All containers are connected inside the same Docker network.
-The Flask app connects using container names (e.g. mysql_s0_primary).
-
 ## To start all containers
 ```
 docker compose up -d
